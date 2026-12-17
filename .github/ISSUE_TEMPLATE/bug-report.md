@@ -1,5 +1,5 @@
 ---
-name: バグ報告
+name: Bug report
 about: 問題の解決のため報告書を作成してください
 title: ''
 labels: bug
