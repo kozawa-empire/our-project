@@ -1,6 +1,6 @@
 ---
-name: Custom issue template
-about: Describe this issue template's purpose here.
+name: Task template
+about: タスクを整理し、進捗を管理します
 title: ''
 labels: ''
 assignees: ''
